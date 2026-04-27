@@ -3,7 +3,7 @@
 # 🎮 اینستالر پیشرفته تم AsanCraft Group برای MTA San Andreas
 
 <div align="center">
-  <img src="logos.png" alt="AsanCraft Group Logo" width="150">
+  <img src="logos.png" alt="AsanCraft Group Logo" width="450">
 </div>
 
 به نسخه جدید و پیشرفته نصب‌کننده تم **AsanCraft Group** خوش آمدید! این برنامه با استفاده از پایتون و رابط کاربری مدرن `CustomTkinter` بازنویسی شده است تا نصب تم‌ها و فایل‌های گرافیکی بازی **Multi Theft Auto: San Andreas (MTA:SA)** را برای بازیکنان شما به سریع‌ترین و ساده‌ترین شکل ممکن انجام دهد.
